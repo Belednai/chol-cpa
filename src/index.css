@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+Pro:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CPA Professional Design System - Chol Gabriel Apou */
+
+@layer base {
+  :root {
+    /* Professional CPA Color Palette */
+    --background: 0 0% 98.5%;
+    --foreground: 215 25% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 8%;
+
+    /* Professional Gray - Trust & Authority */
+    --primary: 231 4% 28%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 231 4% 38%;
+
+    /* Credible Green - Growth & Success */
+    --accent: 120 45% 30%;
+    --accent-foreground: 0 0% 98%;
+    --accent-soft: 120 35% 85%;
+
+    /* Professional Grays */
+    --secondary: 215 15% 95%;
+    --secondary-foreground: 215 25% 15%;
+
+    --muted: 215 15% 92%;
+    --muted-foreground: 215 15% 45%;
+
+    /* Status Colors */
+    --success: 120 45% 30%;
+    --success-foreground: 0 0% 98%;
+    
+    --warning: 35 85% 55%;
+    --warning-foreground: 215 25% 8%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Borders & Inputs */
+    --border: 215 25% 88%;
+    --input: 215 25% 88%;
+    --ring: 215 75% 15%;
+
+    /* Professional Effects */
+    --shadow-elegant: 215 25% 15% / 0.08;
+    --shadow-glow: 215 55% 25% / 0.15;
+    --gradient-hero: linear-gradient(135deg, hsl(231 4% 28%), hsl(231 4% 38%));
+    --gradient-card: linear-gradient(180deg, hsl(var(--card)), hsl(var(--secondary)));
+
+    /* Spacing & Radii */
+    --radius: 0.75rem;
+    --radius-lg: 1rem;
+    --spacing-section: 5rem;
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Mode for Professional CPA Site */
+    --background: 215 25% 5%;
+    --foreground: 0 0% 95%;
+
+    --card: 215 25% 8%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 215 25% 8%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 231 4% 75%;
+    --primary-foreground: 231 4% 8%;
+    --primary-glow: 231 4% 65%;
+
+    --accent: 120 35% 65%;
+    --accent-foreground: 215 25% 8%;
+    --accent-soft: 120 25% 15%;
+
+    --secondary: 215 15% 12%;
+    --secondary-foreground: 0 0% 85%;
+
+    --muted: 215 15% 15%;
+    --muted-foreground: 215 15% 65%;
+
+    --success: 120 35% 65%;
+    --success-foreground: 215 25% 8%;
+
+    --destructive: 0 65% 65%;
+    --destructive-foreground: 215 25% 8%;
+
+    --border: 215 15% 18%;
+    --input: 215 15% 18%;
+    --ring: 215 45% 75%;
+
+    --shadow-elegant: 0 0% 0% / 0.25;
+    --shadow-glow: 215 55% 65% / 0.2;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-semibold text-foreground;
+  }
+
+  .hero-text {
+    @apply text-4xl md:text-5xl lg:text-6xl font-serif font-bold leading-tight;
+  }
+
+  .section-heading {
+    @apply text-3xl md:text-4xl font-serif font-semibold text-center mb-4;
+  }
+
+  .card-elegant {
+    @apply bg-card rounded-xl shadow-sm border border-border/50 p-6 hover:shadow-md transition-all duration-300;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-primary-foreground hover:bg-primary/90 px-6 py-3 rounded-lg font-medium transition-all duration-200;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-accent-foreground hover:bg-accent/90 px-6 py-3 rounded-lg font-medium transition-all duration-200;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+}
